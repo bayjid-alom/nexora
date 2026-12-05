@@ -1,0 +1,269 @@
+:root {
+    --nexora-charcoal: #171717;
+    --nexora-warm-white: #FAF9F6;
+    --nexora-champagne: #C5A46D;
+    --nexora-champagne-dark: #A8874E;
+    --nexora-soft-gray: #EAEAEA;
+    --nexora-muted-text: #5C5B57;
+}
+
+body {
+    font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    background-color: var(--nexora-warm-white);
+    color: var(--nexora-charcoal);
+    overflow-x: hidden;
+}
+
+.font-editorial {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #FAF9F6;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #C5A46D;
+}
+
+/* ==========================================================================
+       PURE CSS FULL-SCREEN AUTOMATIC HERO SLIDER (3 SLIDES, CROSSFADE + KEN BURNS)
+       ========================================================================== */
+.hero-slider-wrapper {
+    position: relative;
+    width: 100%;
+    min-height: 100vh;
+    overflow: hidden;
+    background-color: #171717;
+}
+
+.hero-slide {
+    position: absolute;
+    inset: 0;
+    opacity: 0;
+    z-index: 1;
+    animation: nexoraHeroCycle 21s infinite ease-in-out;
+}
+
+.hero-slide:nth-child(1) {
+    animation-delay: 0s;
+}
+
+.hero-slide:nth-child(2) {
+    animation-delay: 7s;
+}
+
+.hero-slide:nth-child(3) {
+    animation-delay: 14s;
+}
+
+.hero-slide-bg {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    transform: scale(1);
+    animation: nexoraKenBurns 21s infinite ease-out;
+}
+
+.hero-slide:nth-child(1) .hero-slide-bg {
+    animation-delay: 0s;
+}
+
+.hero-slide:nth-child(2) .hero-slide-bg {
+    animation-delay: 7s;
+}
+
+.hero-slide:nth-child(3) .hero-slide-bg {
+    animation-delay: 14s;
+}
+
+@keyframes nexoraHeroCycle {
+    0% {
+        opacity: 0;
+        z-index: 2;
+    }
+
+    6% {
+        opacity: 1;
+        z-index: 3;
+    }
+
+    33.33% {
+        opacity: 1;
+        z-index: 3;
+    }
+
+    40% {
+        opacity: 0;
+        z-index: 2;
+    }
+
+    100% {
+        opacity: 0;
+        z-index: 1;
+    }
+}
+
+@keyframes nexoraKenBurns {
+    0% {
+        transform: scale(1);
+    }
+
+    40% {
+        transform: scale(1.08);
+    }
+
+    100% {
+        transform: scale(1.08);
+    }
+}
+
+/* Slide Progress Indicator Bars (Pure CSS Sync) */
+.hero-progress-bar {
+    position: relative;
+    height: 2px;
+    background: rgba(250, 249, 246, 0.25);
+    overflow: hidden;
+}
+
+.hero-progress-fill {
+    position: absolute;
+    inset: 0;
+    background: #C5A46D;
+    transform: scaleX(0);
+    transform-origin: left;
+    animation: nexoraProgress 21s infinite linear;
+}
+
+.hero-progress-bar:nth-child(1) .hero-progress-fill {
+    animation-delay: 0s;
+}
+
+.hero-progress-bar:nth-child(2) .hero-progress-fill {
+    animation-delay: 7s;
+}
+
+.hero-progress-bar:nth-child(3) .hero-progress-fill {
+    animation-delay: 14s;
+}
+
+@keyframes nexoraProgress {
+    0% {
+        transform: scaleX(0);
+    }
+
+    33.33% {
+        transform: scaleX(1);
+    }
+
+    33.34%,
+    100% {
+        transform: scaleX(0);
+    }
+}
+
+/* ==========================================================================
+       PURE CSS MOBILE NAVIGATION TOGGLE & MODALS (ZERO JAVASCRIPT)
+       ========================================================================== */
+#mobile-menu-toggle:checked~#mobile-drawer {
+    transform: translateX(0);
+    opacity: 1;
+    pointer-events: auto;
+}
+
+#mobile-menu-toggle:checked~#mobile-backdrop {
+    opacity: 1;
+    pointer-events: auto;
+}
+
+#search-modal-toggle:checked~#search-overlay {
+    opacity: 1;
+    pointer-events: auto;
+    transform: translateY(0);
+}
+
+/* ==========================================================================
+       EDITORIAL UNDERLINE & PRODUCT CARD TRANSITIONS
+       ========================================================================== */
+.nav-underline {
+    position: relative;
+}
+
+.nav-underline::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: -4px;
+    width: 100%;
+    height: 1px;
+    background-color: #C5A46D;
+    transform: scaleX(0);
+    transform-origin: right;
+    transition: transform 0.35s cubic-bezier(0.25, 0.8, 0.25, 1);
+}
+
+.nav-underline:hover::after {
+    transform: scaleX(1);
+    transform-origin: left;
+}
+
+.product-card {
+    transition: border-color 0.35s ease, box-shadow 0.4s ease, transform 0.35s ease;
+}
+
+.product-card:hover {
+    border-color: #C5A46D;
+    box-shadow: 0 20px 40px -24px rgba(23, 23, 23, 0.18);
+}
+
+.product-card .product-img {
+    transition: transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.product-card:hover .product-img {
+    transform: scale(1.04);
+}
+
+/* Subtle Hero Entrance */
+@keyframes fadeSlideUp {
+    from {
+        opacity: 0;
+        transform: translateY(18px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.animate-hero-text {
+    animation: fadeSlideUp 1s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+/* Accessibility: Respect Reduced Motion */
+@media (prefers-reduced-motion: reduce) {
+
+    .hero-slide,
+    .hero-slide-bg,
+    .hero-progress-fill,
+    .animate-hero-text,
+    .product-card,
+    .product-card .product-img {
+        animation: none !important;
+        transition: none !important;
+    }
+
+    .hero-slide:nth-child(1) {
+        opacity: 1;
+        z-index: 3;
+    }
+}

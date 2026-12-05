@@ -1,0 +1,1540 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NEXORA — Discover More. Live Better.</title>
+  <meta name="description"
+    content="NEXORA is an international luxury lifestyle and multi-category retail destination offering curated skincare, wearable technology, fashion, and modern essentials." />
+
+  <!-- Google Fonts: Cormorant Garamond (Editorial Display) & Plus Jakarta Sans (Clean Modern UI) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet" />
+    
+
+  <!-- Font Awesome 6 Free via CDN -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <!-- Tailwind CSS via CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Custom CSS & Pure CSS Animations -->
+  <link rel="stylesheet" href="./style/style.css">
+
+</head>
+
+<body class="antialiased selection:bg-[#C5A46D] selection:text-[#171717]">
+
+  <!-- Pure CSS Checkbox Controllers for Mobile Drawer & Search Bar -->
+  <input type="checkbox" id="mobile-menu-toggle" class="hidden" aria-hidden="true" />
+  <input type="checkbox" id="search-modal-toggle" class="hidden" aria-hidden="true" />
+
+  <!-- ========================================================================
+       ANNOUNCEMENT BAR
+       ======================================================================== -->
+  <div
+    class="bg-[#171717] text-[#FAF9F6] text-[11px] sm:text-xs tracking-[0.2em] uppercase py-2.5 px-4 border-b border-white/10">
+    <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-1 text-center">
+      <span class="text-[#C5A46D] font-medium">Complimentary Global Express Shipping on Orders Over $200</span>
+      <span class="hidden md:inline text-white/70">International Flagship Store &mdash; BDT &amp; USD Pricing
+        Available</span>
+    </div>
+  </div>
+
+  <!-- ========================================================================
+       4. HEADER & NAVIGATION (STICKY, RESPONSIVE, PURE CSS MOBILE MENU)
+       ======================================================================== -->
+  <header class="sticky top-0 z-40 bg-[#FAF9F6]/95 backdrop-blur-md border-b border-[#EAEAEA]">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+
+        <!-- Mobile Menu Trigger (Left on Mobile) -->
+        <div class="flex items-center lg:hidden">
+          <label for="mobile-menu-toggle"
+            class="cursor-pointer p-2 -ml-2 text-[#171717] hover:text-[#C5A46D] transition-colors"
+            aria-label="Open Navigation Menu">
+            <i class="fa-solid fa-bars text-lg"></i>
+          </label>
+        </div>
+
+        <!-- Brand Wordmark & Geometric Emblem -->
+        <a href="#top" class="flex items-center gap-3 group" aria-label="NEXORA Home">
+          <span
+            class="w-8 h-8 border border-[#171717] flex items-center justify-center text-xs font-semibold tracking-widest group-hover:border-[#C5A46D] group-hover:bg-[#171717] group-hover:text-[#C5A46D] transition-colors duration-300">
+            N
+          </span>
+          <div class="flex flex-col">
+            <span class="text-xl sm:text-2xl font-semibold tracking-[0.28em] text-[#171717] leading-none">
+              NEXORA
+            </span>
+            <span class="text-[9px] tracking-[0.24em] uppercase text-[#C5A46D] mt-1 hidden sm:block">
+              Discover More. Live Better.
+            </span>
+          </div>
+        </a>
+
+        <!-- Desktop Primary Navigation -->
+        <nav class="hidden lg:flex items-center space-x-7 xl:space-x-9" aria-label="Main Navigation">
+          <a href="#top"
+            class="nav-underline text-xs uppercase tracking-[0.18em] font-medium text-[#171717] hover:text-[#C5A46D] transition-colors">Home</a>
+          <a href="#featured-products"
+            class="nav-underline text-xs uppercase tracking-[0.18em] font-medium text-[#171717] hover:text-[#C5A46D] transition-colors">Shop</a>
+
+          <!-- Categories Dropdown (Pure CSS Group Hover) -->
+          <div class="relative group py-6">
+            <a href="#categories"
+              class="nav-underline inline-flex items-center gap-1.5 text-xs uppercase tracking-[0.18em] font-medium text-[#171717] hover:text-[#C5A46D] transition-colors">
+              <span>Categories</span>
+              <i
+                class="fa-solid fa-chevron-down text-[9px] text-[#C5A46D] transition-transform duration-300 group-hover:rotate-180"></i>
+            </a>
+            <!-- Editorial Mega Dropdown -->
+            <div
+              class="absolute left-1/2 -translate-x-1/2 top-full w-[540px] bg-[#FAF9F6] border border-[#EAEAEA] shadow-2xl p-7 opacity-0 invisible translate-y-2 group-hover:opacity-100 group-hover:visible group-hover:translate-y-0 transition-all duration-300">
+              <div class="grid grid-cols-2 gap-6">
+                <div>
+                  <p class="text-[10px] uppercase tracking-[0.22em] text-[#C5A46D] font-semibold mb-3">Fashion &amp;
+                    Apparel</p>
+                  <ul class="space-y-2.5 text-xs text-[#171717]/80">
+                    <li><a href="#categories" class="hover:text-[#C5A46D] transition-colors">Men&rsquo;s Tailoring,
+                        Shirts &amp; Watches</a></li>
+                    <li><a href="#categories" class="hover:text-[#C5A46D] transition-colors">Women&rsquo;s Couture,
+                        Denim &amp; Footwear</a></li>
+                    <li><a href="#exclusive-collections" class="hover:text-[#C5A46D] transition-colors">Botanical
+                        Skincare &amp; Face Cream</a></li>
+                  </ul>
+                </div>
+                <div>
+                  <p class="text-[10px] uppercase tracking-[0.22em] text-[#C5A46D] font-semibold mb-3">Tech &amp;
+                    Lifestyle</p>
+                  <ul class="space-y-2.5 text-xs text-[#171717]/80">
+                    <li><a href="#exclusive-collections" class="hover:text-[#C5A46D] transition-colors">Smartwatches,
+                        Audio &amp; Electronics</a></li>
+                    <li><a href="#categories" class="hover:text-[#C5A46D] transition-colors">Pro Sports Gear &amp;
+                        Athletics</a></li>
+                    <li><a href="#new-arrivals" class="hover:text-[#C5A46D] transition-colors">Seasonal Limited
+                        Editions</a></li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <a href="#new-arrivals"
+            class="nav-underline text-xs uppercase tracking-[0.18em] font-medium text-[#171717] hover:text-[#C5A46D] transition-colors">New
+            Arrivals</a>
+          <a href="#best-sellers"
+            class="nav-underline text-xs uppercase tracking-[0.18em] font-medium text-[#171717] hover:text-[#C5A46D] transition-colors">Best
+            Sellers</a>
+          <a href="#brand-highlights"
+            class="nav-underline text-xs uppercase tracking-[0.18em] font-medium text-[#171717] hover:text-[#C5A46D] transition-colors">About</a>
+        </nav>
+
+        <!-- Utility Action Icons (Search, Account, Wishlist, Shopping Bag) -->
+        <div class="flex items-center space-x-4 sm:space-x-5">
+          <!-- Search Trigger -->
+          <label for="search-modal-toggle"
+            class="cursor-pointer text-[#171717] hover:text-[#C5A46D] transition-colors p-1.5" title="Search Catalog"
+            aria-label="Search">
+            <i class="fa-solid fa-magnifying-glass text-sm"></i>
+          </label>
+
+          <!-- Account Dropdown -->
+          <div class="relative group py-4 hidden sm:block">
+            <a href="#account-section" class="text-[#171717] hover:text-[#C5A46D] transition-colors p-1.5"
+              title="Account" aria-label="Account">
+              <i class="fa-regular fa-user text-sm"></i>
+            </a>
+            <div
+              class="absolute right-0 top-full w-48 bg-[#FAF9F6] border border-[#EAEAEA] shadow-xl py-3 px-4 opacity-0 invisible translate-y-2 group-hover:opacity-100 group-hover:visible group-hover:translate-y-0 transition-all duration-300">
+              <p class="text-[10px] uppercase tracking-[0.2em] text-[#C5A46D] mb-2">Member Portal</p>
+              <a href="#account-section"
+                class="block py-1.5 text-xs text-[#171717] hover:text-[#C5A46D] transition-colors">Sign In</a>
+              <a href="#account-section"
+                class="block py-1.5 text-xs text-[#171717] hover:text-[#C5A46D] transition-colors">Create Account</a>
+              <hr class="my-2 border-[#EAEAEA]" />
+              <a href="#best-sellers"
+                class="block py-1.5 text-xs text-[#5C5B57] hover:text-[#171717] transition-colors">Saved Wishlist</a>
+            </div>
+          </div>
+
+          <!-- Wishlist -->
+          <a href="#best-sellers" class="relative text-[#171717] hover:text-[#C5A46D] transition-colors p-1.5"
+            title="Wishlist" aria-label="Wishlist">
+            <i class="fa-regular fa-heart text-sm"></i>
+            <span
+              class="absolute -top-0.5 -right-1 w-4 h-4 rounded-full bg-[#C5A46D] text-[#171717] text-[9px] font-bold flex items-center justify-center">2</span>
+          </a>
+
+          <!-- Shopping Bag -->
+          <a href="#exclusive-collections"
+            class="relative inline-flex items-center gap-2 text-[#171717] hover:text-[#C5A46D] transition-colors p-1.5"
+            title="Shopping Bag" aria-label="Shopping Bag">
+            <i class="fa-solid fa-bag-shopping text-sm"></i>
+            <span class="hidden xl:inline text-xs uppercase tracking-[0.16em] font-medium">Bag</span>
+            <span
+              class="w-5 h-5 rounded-full bg-[#171717] text-[#FAF9F6] text-[10px] font-semibold flex items-center justify-center">3</span>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Collapsible Search Bar Overlay (Pure CSS) -->
+    <div id="search-overlay"
+      class="fixed inset-x-0 top-20 bg-[#FAF9F6] border-b border-[#EAEAEA] shadow-xl py-6 px-4 opacity-0 pointer-events-none -translate-y-4 transition-all duration-300 z-30">
+      <div class="max-w-3xl mx-auto flex items-center gap-4">
+        <i class="fa-solid fa-magnifying-glass text-[#C5A46D]"></i>
+        <input type="search" placeholder="Search Apple Watch Series 10, Botanical Skincare, Men's Tailoring, Audio..."
+          class="w-full bg-transparent border-b border-[#171717]/30 focus:border-[#C5A46D] py-2 text-sm text-[#171717] placeholder-[#5C5B57] focus:outline-none" />
+        <label for="search-modal-toggle"
+          class="cursor-pointer text-xs uppercase tracking-[0.2em] text-[#5C5B57] hover:text-[#171717] px-2 py-1">
+          Close
+        </label>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer & Backdrop (Pure CSS) -->
+  <label for="mobile-menu-toggle" id="mobile-backdrop"
+    class="fixed inset-0 bg-black/50 backdrop-blur-xs opacity-0 pointer-events-none transition-opacity duration-300 z-50 lg:hidden"
+    aria-hidden="true"></label>
+  <aside id="mobile-drawer"
+    class="fixed top-0 left-0 bottom-0 w-80 max-w-[85vw] bg-[#FAF9F6] z-50 transform -translate-x-full opacity-0 pointer-events-none transition-all duration-300 flex flex-col justify-between p-6 border-r border-[#EAEAEA] lg:hidden">
+    <div>
+      <div class="flex items-center justify-between pb-6 border-b border-[#EAEAEA]">
+        <span class="text-lg font-semibold tracking-[0.26em] text-[#171717]">NEXORA</span>
+        <label for="mobile-menu-toggle" class="cursor-pointer p-2 text-[#171717] hover:text-[#C5A46D]"
+          aria-label="Close Menu">
+          <i class="fa-solid fa-xmark text-lg"></i>
+        </label>
+      </div>
+      <nav class="mt-6 flex flex-col space-y-4">
+        <a href="#top"
+          class="text-xs uppercase tracking-[0.2em] font-medium text-[#171717] hover:text-[#C5A46D] py-1">Home</a>
+        <a href="#featured-products"
+          class="text-xs uppercase tracking-[0.2em] font-medium text-[#171717] hover:text-[#C5A46D] py-1">Shop All</a>
+        <a href="#categories"
+          class="text-xs uppercase tracking-[0.2em] font-medium text-[#171717] hover:text-[#C5A46D] py-1">Categories</a>
+        <a href="#new-arrivals"
+          class="text-xs uppercase tracking-[0.2em] font-medium text-[#171717] hover:text-[#C5A46D] py-1">New
+          Arrivals</a>
+        <a href="#best-sellers"
+          class="text-xs uppercase tracking-[0.2em] font-medium text-[#171717] hover:text-[#C5A46D] py-1">Best
+          Sellers</a>
+        <a href="#exclusive-collections"
+          class="text-xs uppercase tracking-[0.2em] font-medium text-[#171717] hover:text-[#C5A46D] py-1">Exclusive
+          Collections</a>
+        <a href="#brand-highlights"
+          class="text-xs uppercase tracking-[0.2em] font-medium text-[#171717] hover:text-[#C5A46D] py-1">About
+          NEXORA</a>
+      </nav>
+    </div>
+    <div class="pt-6 border-t border-[#EAEAEA] space-y-3">
+      <a href="#account-section"
+        class="block w-full text-center bg-[#171717] text-[#FAF9F6] text-xs uppercase tracking-[0.2em] py-3 hover:bg-[#C5A46D] hover:text-[#171717] transition-colors">
+        Sign In / Register
+      </a>
+      <p class="text-[11px] text-center text-[#5C5B57] tracking-wider">Discover More. Live Better.</p>
+    </div>
+  </aside>
+
+  <main id="top">
+
+    <!-- ======================================================================
+         1. HERO BANNER — FULL-SCREEN AUTOMATIC CSS SLIDER (3 EDITORIAL SLIDES)
+         ====================================================================== -->
+    <section class="hero-slider-wrapper flex items-center" aria-label="Featured Editorial Campaigns">
+
+      <!-- Slide 1: Luxury Skincare & Botanical Formulations (Reference: Natural Beauty Cosmetics) -->
+      <div class="hero-slide">
+        <img src="https://images.unsplash.com/photo-1616394584738-fc6e612e71b9?auto=format&fit=crop&w=2000&q=85"
+          alt="NEXORA Botanical Skincare and Luxury Cosmetics" class="hero-slide-bg" />
+        <div class="absolute inset-0 bg-gradient-to-r from-[#171717]/85 via-[#171717]/55 to-transparent"></div>
+        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-full min-h-screen flex items-center">
+          <div class="max-w-2xl text-[#FAF9F6] pt-12 animate-hero-text">
+            <p class="text-xs uppercase tracking-[0.3em] text-[#C5A46D] font-medium mb-4">
+              01 / Botanical Apothecary &amp; Skincare
+            </p>
+            <h1 class="font-editorial text-4xl sm:text-6xl lg:text-7xl font-normal leading-[1.08] tracking-tight mb-6">
+              Pure Radiance, <br /><span class="italic text-[#C5A46D]">Refined by Nature.</span>
+            </h1>
+            <p class="text-sm sm:text-base text-[#FAF9F6]/85 font-light leading-relaxed max-w-lg mb-9">
+              Experience clinical-grade botanical infusions and revitalizing face creams crafted for luminous, enduring
+              skin health.
+            </p>
+            <div class="flex flex-wrap items-center gap-4">
+              <a href="#best-sellers"
+                class="inline-flex items-center gap-3 bg-[#C5A46D] text-[#171717] px-8 py-4 text-xs uppercase tracking-[0.22em] font-semibold hover:bg-[#FAF9F6] transition-colors duration-300">
+                <span>Shop Skincare</span>
+                <i class="fa-solid fa-arrow-right text-[11px]"></i>
+              </a>
+              <a href="#categories"
+                class="inline-flex items-center gap-3 border border-[#FAF9F6]/40 text-[#FAF9F6] px-8 py-4 text-xs uppercase tracking-[0.22em] font-medium hover:border-[#C5A46D] hover:text-[#C5A46D] transition-colors duration-300">
+                Explore Catalog
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Slide 2: Next-Generation Wearable Tech & Audio (Reference: Apple Watch Series 10 & Headphones) -->
+      <div class="hero-slide">
+        <img src="https://images.unsplash.com/photo-1546868871-7041f2a55e12?auto=format&fit=crop&w=2000&q=85"
+          alt="Apple Watch Series 10 and Flagship Electronics" class="hero-slide-bg" />
+        <div class="absolute inset-0 bg-gradient-to-r from-[#171717]/90 via-[#171717]/60 to-[#171717]/20"></div>
+        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-full min-h-screen flex items-center">
+          <div class="max-w-2xl text-[#FAF9F6] pt-12">
+            <p class="text-xs uppercase tracking-[0.3em] text-[#C5A46D] font-medium mb-4">
+              02 / Precision Horology &amp; Acoustics
+            </p>
+            <h2 class="font-editorial text-4xl sm:text-6xl lg:text-7xl font-normal leading-[1.08] tracking-tight mb-6">
+              Intelligence <br /><span class="italic text-[#C5A46D]">Worn Effortlessly.</span>
+            </h2>
+            <p class="text-sm sm:text-base text-[#FAF9F6]/85 font-light leading-relaxed max-w-lg mb-9">
+              Featuring the flagship Apple Watch Series 10 with our largest wide-angle OLED display yet, paired with
+              studio-grade wireless audio.
+            </p>
+            <div class="flex flex-wrap items-center gap-4">
+              <a href="#exclusive-collections"
+                class="inline-flex items-center gap-3 bg-[#C5A46D] text-[#171717] px-8 py-4 text-xs uppercase tracking-[0.22em] font-semibold hover:bg-[#FAF9F6] transition-colors duration-300">
+                <span>Shop Tech Showcase</span>
+                <i class="fa-solid fa-arrow-right text-[11px]"></i>
+              </a>
+              <a href="#featured-products"
+                class="inline-flex items-center gap-3 border border-[#FAF9F6]/40 text-[#FAF9F6] px-8 py-4 text-xs uppercase tracking-[0.22em] font-medium hover:border-[#C5A46D] hover:text-[#C5A46D] transition-colors duration-300">
+                View Specifications
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Slide 3: Contemporary Fashion & Athletic Footwear (Reference: Men's, Women's & Sports) -->
+      <div class="hero-slide">
+        <img src="https://images.unsplash.com/photo-1441984904996-e0b6ba687e04?auto=format&fit=crop&w=2000&q=85"
+          alt="NEXORA Contemporary Apparel and Performance Footwear" class="hero-slide-bg" />
+        <div class="absolute inset-0 bg-gradient-to-r from-[#171717]/85 via-[#171717]/55 to-transparent"></div>
+        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-full min-h-screen flex items-center">
+          <div class="max-w-2xl text-[#FAF9F6] pt-12">
+            <p class="text-xs uppercase tracking-[0.3em] text-[#C5A46D] font-medium mb-4">
+              03 / International Apparel &amp; Athletics
+            </p>
+            <h2 class="font-editorial text-4xl sm:text-6xl lg:text-7xl font-normal leading-[1.08] tracking-tight mb-6">
+              Tailored Form, <br /><span class="italic text-[#C5A46D]">Dynamic Motion.</span>
+            </h2>
+            <p class="text-sm sm:text-base text-[#FAF9F6]/85 font-light leading-relaxed max-w-lg mb-9">
+              From structured architectural menswear and women&rsquo;s silhouettes to precision performance footwear
+              engineered for everyday excellence.
+            </p>
+            <div class="flex flex-wrap items-center gap-4">
+              <a href="#new-arrivals"
+                class="inline-flex items-center gap-3 bg-[#C5A46D] text-[#171717] px-8 py-4 text-xs uppercase tracking-[0.22em] font-semibold hover:bg-[#FAF9F6] transition-colors duration-300">
+                <span>Shop New Season</span>
+                <i class="fa-solid fa-arrow-right text-[11px]"></i>
+              </a>
+              <a href="#categories"
+                class="inline-flex items-center gap-3 border border-[#FAF9F6]/40 text-[#FAF9F6] px-8 py-4 text-xs uppercase tracking-[0.22em] font-medium hover:border-[#C5A46D] hover:text-[#C5A46D] transition-colors duration-300">
+                Browse Departments
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Synchronized Pure CSS Slide Progress Indicators -->
+      <div class="absolute bottom-8 inset-x-0 z-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between gap-6">
+          <div class="grid grid-cols-3 gap-4 w-full max-w-md">
+            <div>
+              <span class="block text-[10px] tracking-[0.2em] text-[#FAF9F6]/70 uppercase mb-1.5">01 Skincare</span>
+              <div class="hero-progress-bar">
+                <div class="hero-progress-fill"></div>
+              </div>
+            </div>
+            <div>
+              <span class="block text-[10px] tracking-[0.2em] text-[#FAF9F6]/70 uppercase mb-1.5">02 Wearables</span>
+              <div class="hero-progress-bar">
+                <div class="hero-progress-fill"></div>
+              </div>
+            </div>
+            <div>
+              <span class="block text-[10px] tracking-[0.2em] text-[#FAF9F6]/70 uppercase mb-1.5">03 Fashion</span>
+              <div class="hero-progress-bar">
+                <div class="hero-progress-fill"></div>
+              </div>
+            </div>
+          </div>
+          <span class="hidden md:inline-block text-[10px] uppercase tracking-[0.25em] text-[#FAF9F6]/60">
+            Scroll to Discover &darr;
+          </span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         2. FEATURED CATEGORIES (PRESERVING ALL REFERENCE DEPARTMENTS)
+         ====================================================================== -->
+    <section id="categories" class="py-20 lg:py-28 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row md:items-end justify-between mb-14 gap-6">
+        <div>
+          <p class="text-xs uppercase tracking-[0.28em] text-[#C5A46D] font-semibold mb-3">Curated Departments</p>
+          <h2 class="font-editorial text-3xl sm:text-5xl font-normal text-[#171717]">Shop by Category</h2>
+        </div>
+        <p class="text-sm text-[#5C5B57] max-w-md leading-relaxed">
+          Explore five signature verticals uniting high-fashion tailoring, botanical skincare, flagship electronics, and
+          athletic equipment.
+        </p>
+      </div>
+
+      <!-- 5-Card Editorial Grid (Men's, Women's Fashion, Electronics, Skincare & Beauty, Sports) -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-6">
+
+        <!-- Category 1: Men's -->
+        <a href="#featured-products"
+          class="group relative overflow-hidden bg-[#171717] aspect-[3/4] block border border-[#EAEAEA]">
+          <img src="https://images.unsplash.com/photo-1617137968427-85924c800a22?auto=format&fit=crop&w=800&q=80"
+            alt="Men's Apparel, Shirts, Jeans, Shoes & Watches"
+            class="w-full h-full object-cover opacity-85 group-hover:scale-105 group-hover:opacity-75 transition-all duration-700" />
+          <div class="absolute inset-0 bg-gradient-to-t from-[#171717]/90 via-[#171717]/20 to-transparent"></div>
+          <div class="absolute bottom-0 inset-x-0 p-6 text-[#FAF9F6]">
+            <span class="text-[10px] uppercase tracking-[0.22em] text-[#C5A46D] block mb-1">Department 01</span>
+            <h3 class="font-editorial text-2xl font-medium mb-1">Men&rsquo;s</h3>
+            <p class="text-xs text-[#FAF9F6]/75">Shirts &bull; Jeans &bull; Shoes &bull; Watch</p>
+          </div>
+        </a>
+
+        <!-- Category 2: Women's Fashion -->
+        <a href="#featured-products"
+          class="group relative overflow-hidden bg-[#171717] aspect-[3/4] block border border-[#EAEAEA]">
+          <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=800&q=80"
+            alt="Women's Fashion, Tops, Denim, Heels & Watches"
+            class="w-full h-full object-cover opacity-85 group-hover:scale-105 group-hover:opacity-75 transition-all duration-700" />
+          <div class="absolute inset-0 bg-gradient-to-t from-[#171717]/90 via-[#171717]/20 to-transparent"></div>
+          <div class="absolute bottom-0 inset-x-0 p-6 text-[#FAF9F6]">
+            <span class="text-[10px] uppercase tracking-[0.22em] text-[#C5A46D] block mb-1">Department 02</span>
+            <h3 class="font-editorial text-2xl font-medium mb-1">Women&rsquo;s Fashion</h3>
+            <p class="text-xs text-[#FAF9F6]/75">Tops &bull; Jeans &bull; Shoes &bull; Watch</p>
+          </div>
+        </a>
+
+        <!-- Category 3: Skincare & Beauty -->
+        <a href="#best-sellers"
+          class="group relative overflow-hidden bg-[#171717] aspect-[3/4] block border border-[#EAEAEA]">
+          <img src="https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&w=800&q=80"
+            alt="Botanical Skincare, Face Cream & Serums"
+            class="w-full h-full object-cover opacity-85 group-hover:scale-105 group-hover:opacity-75 transition-all duration-700" />
+          <div class="absolute inset-0 bg-gradient-to-t from-[#171717]/90 via-[#171717]/20 to-transparent"></div>
+          <div class="absolute bottom-0 inset-x-0 p-6 text-[#FAF9F6]">
+            <span class="text-[10px] uppercase tracking-[0.22em] text-[#C5A46D] block mb-1">Department 03</span>
+            <h3 class="font-editorial text-2xl font-medium mb-1">Skincare &amp; Beauty</h3>
+            <p class="text-xs text-[#FAF9F6]/75">Face Cream &bull; Botanical Serums</p>
+          </div>
+        </a>
+
+        <!-- Category 4: Electronics Items -->
+        <a href="#exclusive-collections"
+          class="group relative overflow-hidden bg-[#171717] aspect-[3/4] block border border-[#EAEAEA]">
+          <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=800&q=80"
+            alt="Electronics, Smartwatches, Audio, Television & Home Appliances"
+            class="w-full h-full object-cover opacity-85 group-hover:scale-105 group-hover:opacity-75 transition-all duration-700" />
+          <div class="absolute inset-0 bg-gradient-to-t from-[#171717]/90 via-[#171717]/20 to-transparent"></div>
+          <div class="absolute bottom-0 inset-x-0 p-6 text-[#FAF9F6]">
+            <span class="text-[10px] uppercase tracking-[0.22em] text-[#C5A46D] block mb-1">Department 04</span>
+            <h3 class="font-editorial text-2xl font-medium mb-1">Electronics</h3>
+            <p class="text-xs text-[#FAF9F6]/75">Watch &bull; Audio &bull; TV &bull; Home Tech</p>
+          </div>
+        </a>
+
+        <!-- Category 5: Sports Items -->
+        <a href="#trending-products"
+          class="group relative overflow-hidden bg-[#171717] aspect-[3/4] block border border-[#EAEAEA] sm:col-span-2 lg:col-span-1">
+          <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=800&q=80"
+            alt="Sports Equipment: Football, Cricket, Rugby, Tennis & Footwear"
+            class="w-full h-full object-cover opacity-85 group-hover:scale-105 group-hover:opacity-75 transition-all duration-700" />
+          <div class="absolute inset-0 bg-gradient-to-t from-[#171717]/90 via-[#171717]/20 to-transparent"></div>
+          <div class="absolute bottom-0 inset-x-0 p-6 text-[#FAF9F6]">
+            <span class="text-[10px] uppercase tracking-[0.22em] text-[#C5A46D] block mb-1">Department 05</span>
+            <h3 class="font-editorial text-2xl font-medium mb-1">Sports &amp; Athletics</h3>
+            <p class="text-xs text-[#FAF9F6]/75">Football &bull; Cricket &bull; Tennis &bull; Gear</p>
+          </div>
+        </a>
+
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         3. NEW ARRIVALS (REDESIGNING REFERENCE "NEW PRODUCT" WITH PREMIUM CARDS)
+         ====================================================================== -->
+    <section id="new-arrivals" class="py-20 lg:py-28 bg-white border-y border-[#EAEAEA]">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between mb-14 gap-4">
+          <div>
+            <p class="text-xs uppercase tracking-[0.28em] text-[#C5A46D] font-semibold mb-3">Just Landed</p>
+            <h2 class="font-editorial text-3xl sm:text-5xl font-normal text-[#171717]">New Arrivals</h2>
+          </div>
+          <a href="#featured-products"
+            class="inline-flex items-center gap-2 text-xs uppercase tracking-[0.2em] font-semibold text-[#171717] hover:text-[#C5A46D] transition-colors">
+            <span>View All New Season</span>
+            <i class="fa-solid fa-arrow-right text-[11px]"></i>
+          </a>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+
+          <!-- Card 1 -->
+          <article class="product-card group bg-[#FAF9F6] border border-[#EAEAEA] flex flex-col justify-between">
+            <div>
+              <div class="relative aspect-[4/5] overflow-hidden bg-[#EAEAEA]/40">
+                <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=800&q=85"
+                  alt="Chronograph Minimalist Steel Watch" class="product-img w-full h-full object-cover" />
+                <span
+                  class="absolute top-3.5 left-3.5 bg-[#171717] text-[#FAF9F6] text-[10px] uppercase tracking-[0.18em] px-3 py-1 font-medium">New</span>
+                <button type="button" aria-label="Save to Wishlist"
+                  class="absolute top-3.5 right-3.5 w-9 h-9 bg-[#FAF9F6]/90 backdrop-blur-xs text-[#171717] hover:bg-[#171717] hover:text-[#C5A46D] flex items-center justify-center transition-colors">
+                  <i class="fa-regular fa-heart text-xs"></i>
+                </button>
+              </div>
+              <div class="p-6">
+                <div class="flex items-center justify-between text-[11px] text-[#5C5B57] mb-2">
+                  <span class="uppercase tracking-[0.16em]">Men&rsquo;s Horology</span>
+                  <span class="text-[#C5A46D] font-medium"><i class="fa-solid fa-star text-[10px]"></i> 4.9 (128)</span>
+                </div>
+                <h3 class="font-editorial text-2xl font-medium text-[#171717] mb-1.5">Aurelius Minimalist Watch</h3>
+                <p class="text-xs text-[#5C5B57] line-clamp-2 mb-4">Sapphire crystal dial with brushed stainless steel
+                  casing and Italian leather strap.</p>
+              </div>
+            </div>
+            <div class="px-6 pb-6 pt-0">
+              <div class="flex items-baseline gap-2.5 mb-4">
+                <span class="text-base font-semibold text-[#171717]">$185.00</span>
+                <span class="text-xs text-[#5C5B57] line-through">$220.00</span>
+              </div>
+              <a href="#exclusive-collections"
+                class="block w-full text-center border border-[#171717] bg-transparent text-[#171717] py-3 text-xs uppercase tracking-[0.2em] font-semibold hover:bg-[#171717] hover:text-[#FAF9F6] transition-colors duration-300">
+                Add to Bag
+              </a>
+            </div>
+          </article>
+
+          <!-- Card 2 -->
+          <article class="product-card group bg-[#FAF9F6] border border-[#EAEAEA] flex flex-col justify-between">
+            <div>
+              <div class="relative aspect-[4/5] overflow-hidden bg-[#EAEAEA]/40">
+                <img src="https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=800&q=85"
+                  alt="Botanical Revitalizing Face Cream" class="product-img w-full h-full object-cover" />
+                <span
+                  class="absolute top-3.5 left-3.5 bg-[#C5A46D] text-[#171717] text-[10px] uppercase tracking-[0.18em] px-3 py-1 font-semibold">-15%</span>
+                <button type="button" aria-label="Save to Wishlist"
+                  class="absolute top-3.5 right-3.5 w-9 h-9 bg-[#FAF9F6]/90 backdrop-blur-xs text-[#171717] hover:bg-[#171717] hover:text-[#C5A46D] flex items-center justify-center transition-colors">
+                  <i class="fa-regular fa-heart text-xs"></i>
+                </button>
+              </div>
+              <div class="p-6">
+                <div class="flex items-center justify-between text-[11px] text-[#5C5B57] mb-2">
+                  <span class="uppercase tracking-[0.16em]">Botanical Skincare</span>
+                  <span class="text-[#C5A46D] font-medium"><i class="fa-solid fa-star text-[10px]"></i> 5.0 (94)</span>
+                </div>
+                <h3 class="font-editorial text-2xl font-medium text-[#171717] mb-1.5">Aloe &amp; Peptide Face Cream</h3>
+                <p class="text-xs text-[#5C5B57] line-clamp-2 mb-4">Deep hydration botanical complex formulated for
+                  radiant skin barrier renewal.</p>
+              </div>
+            </div>
+            <div class="px-6 pb-6 pt-0">
+              <div class="flex items-baseline gap-2.5 mb-4">
+                <span class="text-base font-semibold text-[#171717]">1,500 BDT</span>
+                <span class="text-xs text-[#5C5B57] line-through">1,780 BDT</span>
+              </div>
+              <a href="#best-sellers"
+                class="block w-full text-center border border-[#171717] bg-transparent text-[#171717] py-3 text-xs uppercase tracking-[0.2em] font-semibold hover:bg-[#171717] hover:text-[#FAF9F6] transition-colors duration-300">
+                Add to Bag
+              </a>
+            </div>
+          </article>
+
+          <!-- Card 3 -->
+          <article class="product-card group bg-[#FAF9F6] border border-[#EAEAEA] flex flex-col justify-between">
+            <div>
+              <div class="relative aspect-[4/5] overflow-hidden bg-[#EAEAEA]/40">
+                <img src="https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=800&q=85"
+                  alt="Structured Leather Atelier Tote" class="product-img w-full h-full object-cover" />
+                <span
+                  class="absolute top-3.5 left-3.5 bg-[#171717] text-[#FAF9F6] text-[10px] uppercase tracking-[0.18em] px-3 py-1 font-medium">New</span>
+                <button type="button" aria-label="Save to Wishlist"
+                  class="absolute top-3.5 right-3.5 w-9 h-9 bg-[#FAF9F6]/90 backdrop-blur-xs text-[#171717] hover:bg-[#171717] hover:text-[#C5A46D] flex items-center justify-center transition-colors">
+                  <i class="fa-regular fa-heart text-xs"></i>
+                </button>
+              </div>
+              <div class="p-6">
+                <div class="flex items-center justify-between text-[11px] text-[#5C5B57] mb-2">
+                  <span class="uppercase tracking-[0.16em]">Women&rsquo;s Fashion</span>
+                  <span class="text-[#C5A46D] font-medium"><i class="fa-solid fa-star text-[10px]"></i> 4.8 (76)</span>
+                </div>
+                <h3 class="font-editorial text-2xl font-medium text-[#171717] mb-1.5">Milano Structured Tote</h3>
+                <p class="text-xs text-[#5C5B57] line-clamp-2 mb-4">Full-grain pebble leather silhouette with brushed
+                  champagne-gold hardware.</p>
+              </div>
+            </div>
+            <div class="px-6 pb-6 pt-0">
+              <div class="flex items-baseline gap-2.5 mb-4">
+                <span class="text-base font-semibold text-[#171717]">$240.00</span>
+              </div>
+              <a href="#featured-products"
+                class="block w-full text-center border border-[#171717] bg-transparent text-[#171717] py-3 text-xs uppercase tracking-[0.2em] font-semibold hover:bg-[#171717] hover:text-[#FAF9F6] transition-colors duration-300">
+                Add to Bag
+              </a>
+            </div>
+          </article>
+
+          <!-- Card 4 -->
+          <article class="product-card group bg-[#FAF9F6] border border-[#EAEAEA] flex flex-col justify-between">
+            <div>
+              <div class="relative aspect-[4/5] overflow-hidden bg-[#EAEAEA]/40">
+                <img src="https://images.unsplash.com/photo-1583394838336-acd977736f90?auto=format&fit=crop&w=800&q=85"
+                  alt="Studio ANC Wireless Headphones" class="product-img w-full h-full object-cover" />
+                <span
+                  class="absolute top-3.5 left-3.5 bg-[#C5A46D] text-[#171717] text-[10px] uppercase tracking-[0.18em] px-3 py-1 font-semibold">-20%</span>
+                <button type="button" aria-label="Save to Wishlist"
+                  class="absolute top-3.5 right-3.5 w-9 h-9 bg-[#FAF9F6]/90 backdrop-blur-xs text-[#171717] hover:bg-[#171717] hover:text-[#C5A46D] flex items-center justify-center transition-colors">
+                  <i class="fa-regular fa-heart text-xs"></i>
+                </button>
+              </div>
+              <div class="p-6">
+                <div class="flex items-center justify-between text-[11px] text-[#5C5B57] mb-2">
+                  <span class="uppercase tracking-[0.16em]">Electronics &amp; Audio</span>
+                  <span class="text-[#C5A46D] font-medium"><i class="fa-solid fa-star text-[10px]"></i> 4.9 (210)</span>
+                </div>
+                <h3 class="font-editorial text-2xl font-medium text-[#171717] mb-1.5">BT Series Studio Headphones</h3>
+                <p class="text-xs text-[#5C5B57] line-clamp-2 mb-4">Adaptive noise cancellation with 45-hour battery
+                  endurance and lossless acoustic drivers.</p>
+              </div>
+            </div>
+            <div class="px-6 pb-6 pt-0">
+              <div class="flex items-baseline gap-2.5 mb-4">
+                <span class="text-base font-semibold text-[#171717]">$159.00</span>
+                <span class="text-xs text-[#5C5B57] line-through">$199.00</span>
+              </div>
+              <a href="#exclusive-collections"
+                class="block w-full text-center border border-[#171717] bg-transparent text-[#171717] py-3 text-xs uppercase tracking-[0.2em] font-semibold hover:bg-[#171717] hover:text-[#FAF9F6] transition-colors duration-300">
+                Add to Bag
+              </a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         4. TRENDING PRODUCTS (EDITORIAL ASYMMETRIC SHOWCASE)
+         ====================================================================== -->
+    <section id="trending-products" class="py-20 lg:py-28 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-16">
+        <p class="text-xs uppercase tracking-[0.28em] text-[#C5A46D] font-semibold mb-3">Global Demand</p>
+        <h2 class="font-editorial text-3xl sm:text-5xl font-normal text-[#171717] mb-4">Trending This Season</h2>
+        <p class="text-sm text-[#5C5B57] leading-relaxed">
+          Most-coveted selections across smartphone flagships, athletic footwear, and tailored wardrobe staples.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+
+        <!-- Trending 1: Smartphone Flagship (Reference: Phone 16 Pro banner) -->
+        <article class="product-card group bg-white border border-[#EAEAEA] flex flex-col justify-between">
+          <div>
+            <div class="relative aspect-[4/4] overflow-hidden bg-[#171717]">
+              <img src="https://images.unsplash.com/photo-1695048133142-1a20484d2569?auto=format&fit=crop&w=900&q=85"
+                alt="Titanium Flagship Pro Smartphone" class="product-img w-full h-full object-cover" />
+              <span
+                class="absolute top-3.5 left-3.5 bg-[#C5A46D] text-[#171717] text-[10px] uppercase tracking-[0.18em] px-3 py-1 font-semibold">Trending
+                #1</span>
+              <button type="button" aria-label="Save to Wishlist"
+                class="absolute top-3.5 right-3.5 w-9 h-9 bg-[#FAF9F6]/90 text-[#171717] hover:bg-[#171717] hover:text-[#C5A46D] flex items-center justify-center transition-colors">
+                <i class="fa-regular fa-heart text-xs"></i>
+              </button>
+            </div>
+            <div class="p-6">
+              <div class="flex items-center justify-between text-[11px] text-[#5C5B57] mb-2">
+                <span class="uppercase tracking-[0.16em]">Flagship Mobile</span>
+                <span class="text-[#C5A46D] font-medium"><i class="fa-solid fa-star text-[10px]"></i> 5.0 (342)</span>
+              </div>
+              <h3 class="font-editorial text-2xl font-medium text-[#171717] mb-2">Pro Titanium Edition (128GB)</h3>
+              <p class="text-xs text-[#5C5B57] leading-relaxed mb-4">6.3-inch Super Retina XDR OLED display, 48MP pro
+                camera system, and precision titanium frame.</p>
+            </div>
+          </div>
+          <div class="px-6 pb-6">
+            <div class="flex items-baseline gap-2.5 mb-4">
+              <span class="text-lg font-semibold text-[#171717]">$1,500.00</span>
+              <span class="text-xs text-[#5C5B57] line-through">$1,650.00</span>
+            </div>
+            <a href="#exclusive-collections"
+              class="block w-full text-center bg-[#171717] text-[#FAF9F6] py-3.5 text-xs uppercase tracking-[0.2em] font-semibold hover:bg-[#C5A46D] hover:text-[#171717] transition-colors duration-300">
+              Add to Bag
+            </a>
+          </div>
+        </article>
+
+        <!-- Trending 2: Performance Running Shoe (Reference: Shoe For Sale banner) -->
+        <article class="product-card group bg-white border border-[#EAEAEA] flex flex-col justify-between">
+          <div>
+            <div class="relative aspect-[4/4] overflow-hidden bg-[#EAEAEA]/40">
+              <img src="https://images.unsplash.com/photo-1549298916-b41d501d3772?auto=format&fit=crop&w=900&q=85"
+                alt="Kinetic Pro Athletic Footwear" class="product-img w-full h-full object-cover" />
+              <span
+                class="absolute top-3.5 left-3.5 bg-[#171717] text-[#FAF9F6] text-[10px] uppercase tracking-[0.18em] px-3 py-1 font-semibold">Up
+                to 50% Off</span>
+              <button type="button" aria-label="Save to Wishlist"
+                class="absolute top-3.5 right-3.5 w-9 h-9 bg-[#FAF9F6]/90 text-[#171717] hover:bg-[#171717] hover:text-[#C5A46D] flex items-center justify-center transition-colors">
+                <i class="fa-regular fa-heart text-xs"></i>
+              </button>
+            </div>
+            <div class="p-6">
+              <div class="flex items-center justify-between text-[11px] text-[#5C5B57] mb-2">
+                <span class="uppercase tracking-[0.16em]">Sports &amp; Footwear</span>
+                <span class="text-[#C5A46D] font-medium"><i class="fa-solid fa-star text-[10px]"></i> 4.8 (189)</span>
+              </div>
+              <h3 class="font-editorial text-2xl font-medium text-[#171717] mb-2">AeroStride Performance Runner</h3>
+              <p class="text-xs text-[#5C5B57] leading-relaxed mb-4">Featherweight breathable knit upper with responsive
+                carbon-infused cushioning for road and court.</p>
+            </div>
+          </div>
+          <div class="px-6 pb-6">
+            <div class="flex items-baseline gap-2.5 mb-4">
+              <span class="text-lg font-semibold text-[#171717]">$110.00</span>
+              <span class="text-xs text-[#5C5B57] line-through">$220.00</span>
+            </div>
+            <a href="#featured-products"
+              class="block w-full text-center bg-[#171717] text-[#FAF9F6] py-3.5 text-xs uppercase tracking-[0.2em] font-semibold hover:bg-[#C5A46D] hover:text-[#171717] transition-colors duration-300">
+              Add to Bag
+            </a>
+          </div>
+        </article>
+
+        <!-- Trending 3: Tailored Menswear & Outerwear -->
+        <article class="product-card group bg-white border border-[#EAEAEA] flex flex-col justify-between">
+          <div>
+            <div class="relative aspect-[4/4] overflow-hidden bg-[#EAEAEA]/40">
+              <img src="https://images.unsplash.com/photo-1594938298603-c8148c4dae35?auto=format&fit=crop&w=900&q=85"
+                alt="Tailored Oxford Shirt & Cashmere Overshirt" class="product-img w-full h-full object-cover" />
+              <span
+                class="absolute top-3.5 left-3.5 bg-[#C5A46D] text-[#171717] text-[10px] uppercase tracking-[0.18em] px-3 py-1 font-semibold">Editor&rsquo;s
+                Pick</span>
+              <button type="button" aria-label="Save to Wishlist"
+                class="absolute top-3.5 right-3.5 w-9 h-9 bg-[#FAF9F6]/90 text-[#171717] hover:bg-[#171717] hover:text-[#C5A46D] flex items-center justify-center transition-colors">
+                <i class="fa-regular fa-heart text-xs"></i>
+              </button>
+            </div>
+            <div class="p-6">
+              <div class="flex items-center justify-between text-[11px] text-[#5C5B57] mb-2">
+                <span class="uppercase tracking-[0.16em]">Men&rsquo;s Tailoring</span>
+                <span class="text-[#C5A46D] font-medium"><i class="fa-solid fa-star text-[10px]"></i> 4.9 (115)</span>
+              </div>
+              <h3 class="font-editorial text-2xl font-medium text-[#171717] mb-2">Sartorial Linen-Cotton Shirt</h3>
+              <p class="text-xs text-[#5C5B57] leading-relaxed mb-4">Single-needle tailored collar with mother-of-pearl
+                buttons for effortless day-to-evening refinement.</p>
+            </div>
+          </div>
+          <div class="px-6 pb-6">
+            <div class="flex items-baseline gap-2.5 mb-4">
+              <span class="text-lg font-semibold text-[#171717]">$95.00</span>
+              <span class="text-xs text-[#5C5B57] line-through">$130.00</span>
+            </div>
+            <a href="#featured-products"
+              class="block w-full text-center bg-[#171717] text-[#FAF9F6] py-3.5 text-xs uppercase tracking-[0.2em] font-semibold hover:bg-[#C5A46D] hover:text-[#171717] transition-colors duration-300">
+              Add to Bag
+            </a>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         5. BEST SELLERS (PRESERVING REFERENCE 4-CARD BEST SELLER COLLECTION)
+         ====================================================================== -->
+    <section id="best-sellers" class="py-20 lg:py-28 bg-white border-t border-[#EAEAEA]">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between mb-14 gap-4">
+          <div>
+            <p class="text-xs uppercase tracking-[0.28em] text-[#C5A46D] font-semibold mb-3">Client Favorites</p>
+            <h2 class="font-editorial text-3xl sm:text-5xl font-normal text-[#171717]">Best Sellers</h2>
+          </div>
+          <p class="text-xs uppercase tracking-[0.18em] text-[#5C5B57]">
+            Verified 4.9/5 Average Customer Satisfaction
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+
+          <!-- Best Seller 1: Face Cream Signature -->
+          <article class="product-card group bg-[#FAF9F6] border border-[#EAEAEA] flex flex-col justify-between">
+            <div>
+              <div class="relative aspect-[4/5] overflow-hidden bg-[#EAEAEA]/40">
+                <img src="https://images.unsplash.com/photo-1556228578-0d85b1a4d571?auto=format&fit=crop&w=800&q=85"
+                  alt="Radiance Revitalizing Face Cream" class="product-img w-full h-full object-cover" />
+                <span
+                  class="absolute top-3.5 left-3.5 bg-[#171717] text-[#C5A46D] text-[10px] uppercase tracking-[0.18em] px-3 py-1 font-semibold">Best
+                  Seller</span>
+                <button type="button" aria-label="Save to Wishlist"
+                  class="absolute top-3.5 right-3.5 w-9 h-9 bg-[#FAF9F6]/90 text-[#171717] hover:bg-[#171717] hover:text-[#C5A46D] flex items-center justify-center transition-colors">
+                  <i class="fa-regular fa-heart text-xs"></i>
+                </button>
+              </div>
+              <div class="p-6">
+                <div class="flex items-center justify-between text-[11px] text-[#5C5B57] mb-2">
+                  <span class="uppercase tracking-[0.16em]">Skincare</span>
+                  <span class="text-[#C5A46D] font-medium"><i class="fa-solid fa-star text-[10px]"></i> 5.0 (412)</span>
+                </div>
+                <h3 class="font-editorial text-2xl font-medium text-[#171717] mb-1.5">Radiance Revitalizing Cream</h3>
+                <p class="text-xs text-[#5C5B57] line-clamp-2 mb-4">Our signature restorative face cream delivering deep
+                  hydration and luminous skin texture.</p>
+              </div>
+            </div>
+            <div class="px-6 pb-6 pt-0">
+              <div class="flex items-baseline gap-2.5 mb-4">
+                <span class="text-base font-semibold text-[#171717]">1,500 BDT</span>
+                <span class="text-xs text-[#5C5B57] line-through">1,850 BDT</span>
+              </div>
+              <button type="button"
+                class="w-full border border-[#171717] text-[#171717] py-3 text-xs uppercase tracking-[0.2em] font-semibold hover:bg-[#171717] hover:text-[#FAF9F6] transition-colors duration-300">
+                Add to Bag
+              </button>
+            </div>
+          </article>
+
+          <!-- Best Seller 2: Youth Lotion & Emulsion -->
+          <article class="product-card group bg-[#FAF9F6] border border-[#EAEAEA] flex flex-col justify-between">
+            <div>
+              <div class="relative aspect-[4/5] overflow-hidden bg-[#EAEAEA]/40">
+                <img src="https://images.unsplash.com/photo-1571781926291-c477ebfd024b?auto=format&fit=crop&w=800&q=85"
+                  alt="Skin-Active Botanical Youth Lotion" class="product-img w-full h-full object-cover" />
+                <span
+                  class="absolute top-3.5 left-3.5 bg-[#C5A46D] text-[#171717] text-[10px] uppercase tracking-[0.18em] px-3 py-1 font-semibold">-18%</span>
+                <button type="button" aria-label="Save to Wishlist"
+                  class="absolute top-3.5 right-3.5 w-9 h-9 bg-[#FAF9F6]/90 text-[#171717] hover:bg-[#171717] hover:text-[#C5A46D] flex items-center justify-center transition-colors">
+                  <i class="fa-regular fa-heart text-xs"></i>
+                </button>
+              </div>
+              <div class="p-6">
+                <div class="flex items-center justify-between text-[11px] text-[#5C5B57] mb-2">
+                  <span class="uppercase tracking-[0.16em]">Botanical Beauty</span>
+                  <span class="text-[#C5A46D] font-medium"><i class="fa-solid fa-star text-[10px]"></i> 4.9 (289)</span>
+                </div>
+                <h3 class="font-editorial text-2xl font-medium text-[#171717] mb-1.5">Skin-Active Youth Emulsion</h3>
+                <p class="text-xs text-[#5C5B57] line-clamp-2 mb-4">Lightweight hyaluronic and botanical extract formula
+                  for balanced daily nourishment.</p>
+              </div>
+            </div>
+            <div class="px-6 pb-6 pt-0">
+              <div class="flex items-baseline gap-2.5 mb-4">
+                <span class="text-base font-semibold text-[#171717]">1,500 BDT</span>
+                <span class="text-xs text-[#5C5B57] line-through">1,820 BDT</span>
+              </div>
+              <button type="button"
+                class="w-full border border-[#171717] text-[#171717] py-3 text-xs uppercase tracking-[0.2em] font-semibold hover:bg-[#171717] hover:text-[#FAF9F6] transition-colors duration-300">
+                Add to Bag
+              </button>
+            </div>
+          </article>
+
+          <!-- Best Seller 3: Natural Aloe Recovery Gel -->
+          <article class="product-card group bg-[#FAF9F6] border border-[#EAEAEA] flex flex-col justify-between">
+            <div>
+              <div class="relative aspect-[4/5] overflow-hidden bg-[#EAEAEA]/40">
+                <img src="https://images.unsplash.com/photo-1611930022073-b7a4ba5fcccd?auto=format&fit=crop&w=800&q=85"
+                  alt="Pure Organic Aloe Recovery Cream" class="product-img w-full h-full object-cover" />
+                <span
+                  class="absolute top-3.5 left-3.5 bg-[#171717] text-[#C5A46D] text-[10px] uppercase tracking-[0.18em] px-3 py-1 font-semibold">Top
+                  Rated</span>
+                <button type="button" aria-label="Save to Wishlist"
+                  class="absolute top-3.5 right-3.5 w-9 h-9 bg-[#FAF9F6]/90 text-[#171717] hover:bg-[#171717] hover:text-[#C5A46D] flex items-center justify-center transition-colors">
+                  <i class="fa-regular fa-heart text-xs"></i>
+                </button>
+              </div>
+              <div class="p-6">
+                <div class="flex items-center justify-between text-[11px] text-[#5C5B57] mb-2">
+                  <span class="uppercase tracking-[0.16em]">Natural Care</span>
+                  <span class="text-[#C5A46D] font-medium"><i class="fa-solid fa-star text-[10px]"></i> 4.9 (305)</span>
+                </div>
+                <h3 class="font-editorial text-2xl font-medium text-[#171717] mb-1.5">Organic Aloe Moisture Balm</h3>
+                <p class="text-xs text-[#5C5B57] line-clamp-2 mb-4">92% pure cold-pressed botanical aloe vera infusion
+                  for calming, luminous skin.</p>
+              </div>
+            </div>
+            <div class="px-6 pb-6 pt-0">
+              <div class="flex items-baseline gap-2.5 mb-4">
+                <span class="text-base font-semibold text-[#171717]">1,500 BDT</span>
+              </div>
+              <button type="button"
+                class="w-full border border-[#171717] text-[#171717] py-3 text-xs uppercase tracking-[0.2em] font-semibold hover:bg-[#171717] hover:text-[#FAF9F6] transition-colors duration-300">
+                Add to Bag
+              </button>
+            </div>
+          </article>
+
+          <!-- Best Seller 4: Time-Intervene Eye & Face Concentrate -->
+          <article class="product-card group bg-[#FAF9F6] border border-[#EAEAEA] flex flex-col justify-between">
+            <div>
+              <div class="relative aspect-[4/5] overflow-hidden bg-[#EAEAEA]/40">
+                <img src="https://images.unsplash.com/photo-1629198688000-71f23e745b6e?auto=format&fit=crop&w=800&q=85"
+                  alt="Time-Intervene Botanical Face Serum" class="product-img w-full h-full object-cover" />
+                <span
+                  class="absolute top-3.5 left-3.5 bg-[#C5A46D] text-[#171717] text-[10px] uppercase tracking-[0.18em] px-3 py-1 font-semibold">-15%</span>
+                <button type="button" aria-label="Save to Wishlist"
+                  class="absolute top-3.5 right-3.5 w-9 h-9 bg-[#FAF9F6]/90 text-[#171717] hover:bg-[#171717] hover:text-[#C5A46D] flex items-center justify-center transition-colors">
+                  <i class="fa-regular fa-heart text-xs"></i>
+                </button>
+              </div>
+              <div class="p-6">
+                <div class="flex items-center justify-between text-[11px] text-[#5C5B57] mb-2">
+                  <span class="uppercase tracking-[0.16em]">Skincare Elixir</span>
+                  <span class="text-[#C5A46D] font-medium"><i class="fa-solid fa-star text-[10px]"></i> 4.8 (198)</span>
+                </div>
+                <h3 class="font-editorial text-2xl font-medium text-[#171717] mb-1.5">Time-Intervene Gold Serum</h3>
+                <p class="text-xs text-[#5C5B57] line-clamp-2 mb-4">Concentrated botanical antioxidant elixir designed
+                  to firm, brighten, and protect.</p>
+              </div>
+            </div>
+            <div class="px-6 pb-6 pt-0">
+              <div class="flex items-baseline gap-2.5 mb-4">
+                <span class="text-base font-semibold text-[#171717]">1,500 BDT</span>
+                <span class="text-xs text-[#5C5B57] line-through">1,760 BDT</span>
+              </div>
+              <button type="button"
+                class="w-full border border-[#171717] text-[#171717] py-3 text-xs uppercase tracking-[0.2em] font-semibold hover:bg-[#171717] hover:text-[#FAF9F6] transition-colors duration-300">
+                Add to Bag
+              </button>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         6. EXCLUSIVE COLLECTIONS (SPOTLIGHTING APPLE WATCH SERIES 10 FROM REFERENCE)
+         ====================================================================== -->
+    <section id="exclusive-collections" class="py-20 lg:py-28 bg-[#171717] text-[#FAF9F6]">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
+
+          <!-- Left Showcase Image -->
+          <div class="lg:col-span-6">
+            <div class="relative bg-[#222222] border border-white/10 p-8 sm:p-12 overflow-hidden group">
+              <span
+                class="absolute top-5 left-5 text-[10px] uppercase tracking-[0.25em] text-[#C5A46D] border border-[#C5A46D]/40 px-3 py-1">
+                Flagship Horology Spotlight
+              </span>
+              <img src="https://images.unsplash.com/photo-1579586337278-3befd40fd17a?auto=format&fit=crop&w=1000&q=85"
+                alt="Apple Watch Series 10 Luxury Edition"
+                class="w-full aspect-square object-cover group-hover:scale-105 transition-transform duration-700" />
+            </div>
+          </div>
+
+          <!-- Right Editorial Product Details (Preserving Exact Reference Specs) -->
+          <div class="lg:col-span-6 space-y-6">
+            <p class="text-xs uppercase tracking-[0.3em] text-[#C5A46D] font-semibold">
+              Exclusive Collection &mdash; Limited Release
+            </p>
+            <h2 class="font-editorial text-4xl sm:text-6xl font-normal leading-tight">
+              Apple Watch Series 10
+            </h2>
+            <p class="text-sm sm:text-base text-[#FAF9F6]/80 font-light leading-relaxed">
+              Series 10 features the largest, most advanced display area of any Apple Watch. Offering up to 75% more
+              screen area than Series 3, up to 30% more than Series 4, 5, 6, and SE, and up to 9% more than Series 7, 8,
+              and 9 &mdash; engineered so you can see and accomplish more at a glance.
+            </p>
+
+            <!-- Structured Specification Grid -->
+            <div class="grid grid-cols-2 sm:grid-cols-3 gap-4 py-6 border-y border-white/15">
+              <div>
+                <span class="block text-[10px] uppercase tracking-[0.2em] text-[#FAF9F6]/50 mb-1">Brand</span>
+                <span class="text-sm font-medium text-[#FAF9F6]">Apple</span>
+              </div>
+              <div>
+                <span class="block text-[10px] uppercase tracking-[0.2em] text-[#FAF9F6]/50 mb-1">Finish</span>
+                <span class="text-sm font-medium text-[#FAF9F6]">Obsidian Black</span>
+              </div>
+              <div>
+                <span class="block text-[10px] uppercase tracking-[0.2em] text-[#FAF9F6]/50 mb-1">Display</span>
+                <span class="text-sm font-medium text-[#FAF9F6]">Wide-Angle OLED</span>
+              </div>
+            </div>
+
+            <div class="flex flex-wrap items-baseline gap-4 pt-2">
+              <span class="font-editorial text-4xl text-[#C5A46D] font-semibold">$250.00</span>
+              <span class="text-xs uppercase tracking-[0.18em] text-[#FAF9F6]/60">In Stock &bull; Ready for Express
+                Dispatch</span>
+            </div>
+
+            <div class="flex flex-col sm:flex-row gap-4 pt-4">
+              <a href="#account-section"
+                class="inline-flex items-center justify-center gap-3 bg-[#C5A46D] text-[#171717] px-9 py-4 text-xs uppercase tracking-[0.22em] font-semibold hover:bg-[#FAF9F6] transition-colors duration-300">
+                <i class="fa-solid fa-bag-shopping text-xs"></i>
+                <span>Add to Bag &mdash; $250</span>
+              </a>
+              <a href="#featured-products"
+                class="inline-flex items-center justify-center gap-3 border border-white/30 text-[#FAF9F6] px-8 py-4 text-xs uppercase tracking-[0.22em] font-medium hover:border-[#C5A46D] hover:text-[#C5A46D] transition-colors duration-300">
+                Compare Series
+              </a>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         7. PROMOTIONAL CAMPAIGN BANNER (SEASONAL SALE UP TO 50% OFF)
+         ====================================================================== -->
+    <section class="relative py-24 lg:py-32 overflow-hidden bg-[#171717]">
+      <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=2000&q=85"
+        alt="NEXORA Private Seasonal Event" class="absolute inset-0 w-full h-full object-cover opacity-35" />
+      <div class="relative z-10 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-[#FAF9F6]">
+        <span
+          class="inline-block border border-[#C5A46D] text-[#C5A46D] text-[10px] uppercase tracking-[0.28em] px-4 py-1.5 mb-6">
+          Private Seasonal Event
+        </span>
+        <h2 class="font-editorial text-4xl sm:text-6xl font-normal leading-tight mb-6">
+          Up to <span class="italic text-[#C5A46D]">50% Off</span> Curated Fashion &amp; Performance Gear
+        </h2>
+        <p class="text-sm sm:text-base text-[#FAF9F6]/80 font-light max-w-xl mx-auto leading-relaxed mb-10">
+          Enjoy privileged seasonal pricing across men&rsquo;s tailoring, women&rsquo;s statement pieces, and athletic
+          footwear for a limited time.
+        </p>
+        <a href="#featured-products"
+          class="inline-flex items-center gap-3 bg-[#FAF9F6] text-[#171717] px-10 py-4 text-xs uppercase tracking-[0.22em] font-semibold hover:bg-[#C5A46D] transition-colors duration-300">
+          <span>Shop the Archive Sale</span>
+          <i class="fa-solid fa-arrow-right text-[11px]"></i>
+        </a>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         8. FEATURED PRODUCTS (COMPLETE MULTI-CATEGORY CATALOG SHOWCASE)
+         ====================================================================== -->
+    <section id="featured-products" class="py-20 lg:py-28 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row md:items-end justify-between mb-14 gap-6">
+        <div>
+          <p class="text-xs uppercase tracking-[0.28em] text-[#C5A46D] font-semibold mb-3">Complete Catalog</p>
+          <h2 class="font-editorial text-3xl sm:text-5xl font-normal text-[#171717]">Featured Essentials</h2>
+        </div>
+        <div class="flex flex-wrap gap-2 text-[11px] uppercase tracking-[0.16em]">
+          <span class="px-4 py-2 bg-[#171717] text-[#FAF9F6]">All</span>
+          <span class="px-4 py-2 border border-[#EAEAEA] text-[#5C5B57]">Men&rsquo;s</span>
+          <span class="px-4 py-2 border border-[#EAEAEA] text-[#5C5B57]">Women&rsquo;s</span>
+          <span class="px-4 py-2 border border-[#EAEAEA] text-[#5C5B57]">Electronics</span>
+          <span class="px-4 py-2 border border-[#EAEAEA] text-[#5C5B57]">Sports</span>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+
+        <!-- Featured 1: Men's Raw Selvedge Jeans -->
+        <article class="product-card group bg-white border border-[#EAEAEA] flex flex-col justify-between">
+          <div>
+            <div class="relative aspect-[4/5] overflow-hidden bg-[#EAEAEA]/40">
+              <img src="https://images.unsplash.com/photo-1542272604-787c3835535d?auto=format&fit=crop&w=800&q=85"
+                alt="Men's Japanese Selvedge Denim Jeans" class="product-img w-full h-full object-cover" />
+              <span
+                class="absolute top-3.5 left-3.5 bg-[#C5A46D] text-[#171717] text-[10px] uppercase tracking-[0.18em] px-3 py-1 font-semibold">-25%</span>
+              <button type="button" aria-label="Save to Wishlist"
+                class="absolute top-3.5 right-3.5 w-9 h-9 bg-[#FAF9F6]/90 text-[#171717] hover:bg-[#171717] hover:text-[#C5A46D] flex items-center justify-center transition-colors">
+                <i class="fa-regular fa-heart text-xs"></i>
+              </button>
+            </div>
+            <div class="p-6">
+              <div class="flex items-center justify-between text-[11px] text-[#5C5B57] mb-2">
+                <span class="uppercase tracking-[0.16em]">Men&rsquo;s Denim</span>
+                <span class="text-[#C5A46D] font-medium"><i class="fa-solid fa-star text-[10px]"></i> 4.8 (84)</span>
+              </div>
+              <h3 class="font-editorial text-2xl font-medium text-[#171717] mb-1.5">Kyoto Selvedge Tapered Jeans</h3>
+              <p class="text-xs text-[#5C5B57] line-clamp-2 mb-4">13oz organic indigo cotton denim with antique brass
+                rivets and tailored straight-taper fit.</p>
+            </div>
+          </div>
+          <div class="px-6 pb-6 pt-0">
+            <div class="flex items-baseline gap-2.5 mb-4">
+              <span class="text-base font-semibold text-[#171717]">$120.00</span>
+              <span class="text-xs text-[#5C5B57] line-through">$160.00</span>
+            </div>
+            <button type="button"
+              class="w-full border border-[#171717] text-[#171717] py-3 text-xs uppercase tracking-[0.2em] font-semibold hover:bg-[#171717] hover:text-[#FAF9F6] transition-colors duration-300">
+              Add to Bag
+            </button>
+          </div>
+        </article>
+
+        <!-- Featured 2: Women's Architectural Heels -->
+        <article class="product-card group bg-white border border-[#EAEAEA] flex flex-col justify-between">
+          <div>
+            <div class="relative aspect-[4/5] overflow-hidden bg-[#EAEAEA]/40">
+              <img src="https://images.unsplash.com/photo-1543163521-1bf539c55dd2?auto=format&fit=crop&w=800&q=85"
+                alt="Women's Suede Atelier Heels" class="product-img w-full h-full object-cover" />
+              <span
+                class="absolute top-3.5 left-3.5 bg-[#171717] text-[#FAF9F6] text-[10px] uppercase tracking-[0.18em] px-3 py-1 font-medium">Limited</span>
+              <button type="button" aria-label="Save to Wishlist"
+                class="absolute top-3.5 right-3.5 w-9 h-9 bg-[#FAF9F6]/90 text-[#171717] hover:bg-[#171717] hover:text-[#C5A46D] flex items-center justify-center transition-colors">
+                <i class="fa-regular fa-heart text-xs"></i>
+              </button>
+            </div>
+            <div class="p-6">
+              <div class="flex items-center justify-between text-[11px] text-[#5C5B57] mb-2">
+                <span class="uppercase tracking-[0.16em]">Women&rsquo;s Footwear</span>
+                <span class="text-[#C5A46D] font-medium"><i class="fa-solid fa-star text-[10px]"></i> 4.9 (67)</span>
+              </div>
+              <h3 class="font-editorial text-2xl font-medium text-[#171717] mb-1.5">Verona Sculpted Slingbacks</h3>
+              <p class="text-xs text-[#5C5B57] line-clamp-2 mb-4">Handcrafted Italian calfskin pumps with cushioned
+                leather insole and 65mm architectural heel.</p>
+            </div>
+          </div>
+          <div class="px-6 pb-6 pt-0">
+            <div class="flex items-baseline gap-2.5 mb-4">
+              <span class="text-base font-semibold text-[#171717]">$195.00</span>
+            </div>
+            <button type="button"
+              class="w-full border border-[#171717] text-[#171717] py-3 text-xs uppercase tracking-[0.2em] font-semibold hover:bg-[#171717] hover:text-[#FAF9F6] transition-colors duration-300">
+              Add to Bag
+            </button>
+          </div>
+        </article>
+
+        <!-- Featured 3: Pro Match Football & Sports Gear -->
+        <article class="product-card group bg-white border border-[#EAEAEA] flex flex-col justify-between">
+          <div>
+            <div class="relative aspect-[4/5] overflow-hidden bg-[#EAEAEA]/40">
+              <img src="https://images.unsplash.com/photo-1614632537423-1e6c2e7e0aab?auto=format&fit=crop&w=800&q=85"
+                alt="Pro Thermo-Bonded Match Football" class="product-img w-full h-full object-cover" />
+              <span
+                class="absolute top-3.5 left-3.5 bg-[#C5A46D] text-[#171717] text-[10px] uppercase tracking-[0.18em] px-3 py-1 font-semibold">-15%</span>
+              <button type="button" aria-label="Save to Wishlist"
+                class="absolute top-3.5 right-3.5 w-9 h-9 bg-[#FAF9F6]/90 text-[#171717] hover:bg-[#171717] hover:text-[#C5A46D] flex items-center justify-center transition-colors">
+                <i class="fa-regular fa-heart text-xs"></i>
+              </button>
+            </div>
+            <div class="p-6">
+              <div class="flex items-center justify-between text-[11px] text-[#5C5B57] mb-2">
+                <span class="uppercase tracking-[0.16em]">Sports Athletics</span>
+                <span class="text-[#C5A46D] font-medium"><i class="fa-solid fa-star text-[10px]"></i> 4.8 (143)</span>
+              </div>
+              <h3 class="font-editorial text-2xl font-medium text-[#171717] mb-1.5">Apex Pro Match Football</h3>
+              <p class="text-xs text-[#5C5B57] line-clamp-2 mb-4">FIFA Quality Pro thermally bonded seamless panels for
+                true aerodynamic flight precision.</p>
+            </div>
+          </div>
+          <div class="px-6 pb-6 pt-0">
+            <div class="flex items-baseline gap-2.5 mb-4">
+              <span class="text-base font-semibold text-[#171717]">$68.00</span>
+              <span class="text-xs text-[#5C5B57] line-through">$80.00</span>
+            </div>
+            <button type="button"
+              class="w-full border border-[#171717] text-[#171717] py-3 text-xs uppercase tracking-[0.2em] font-semibold hover:bg-[#171717] hover:text-[#FAF9F6] transition-colors duration-300">
+              Add to Bag
+            </button>
+          </div>
+        </article>
+
+        <!-- Featured 4: Minimalist 4K OLED Smart Television / Home Electronics -->
+        <article class="product-card group bg-white border border-[#EAEAEA] flex flex-col justify-between">
+          <div>
+            <div class="relative aspect-[4/5] overflow-hidden bg-[#EAEAEA]/40">
+              <img src="https://images.unsplash.com/photo-1593359677879-a4bb92f829d1?auto=format&fit=crop&w=800&q=85"
+                alt="Ultra-Slim 4K Gallery OLED Television" class="product-img w-full h-full object-cover" />
+              <span
+                class="absolute top-3.5 left-3.5 bg-[#171717] text-[#C5A46D] text-[10px] uppercase tracking-[0.18em] px-3 py-1 font-semibold">Flagship</span>
+              <button type="button" aria-label="Save to Wishlist"
+                class="absolute top-3.5 right-3.5 w-9 h-9 bg-[#FAF9F6]/90 text-[#171717] hover:bg-[#171717] hover:text-[#C5A46D] flex items-center justify-center transition-colors">
+                <i class="fa-regular fa-heart text-xs"></i>
+              </button>
+            </div>
+            <div class="p-6">
+              <div class="flex items-center justify-between text-[11px] text-[#5C5B57] mb-2">
+                <span class="uppercase tracking-[0.16em]">Home Electronics</span>
+                <span class="text-[#C5A46D] font-medium"><i class="fa-solid fa-star text-[10px]"></i> 4.9 (91)</span>
+              </div>
+              <h3 class="font-editorial text-2xl font-medium text-[#171717] mb-1.5">GalleryFrame 55&Prime; OLED TV</h3>
+              <p class="text-xs text-[#5C5B57] line-clamp-2 mb-4">Zero-gap wall mount design with Dolby Vision IQ and
+                120Hz self-lit pixel contrast.</p>
+            </div>
+          </div>
+          <div class="px-6 pb-6 pt-0">
+            <div class="flex items-baseline gap-2.5 mb-4">
+              <span class="text-base font-semibold text-[#171717]">$1,290.00</span>
+              <span class="text-xs text-[#5C5B57] line-through">$1,490.00</span>
+            </div>
+            <button type="button"
+              class="w-full border border-[#171717] text-[#171717] py-3 text-xs uppercase tracking-[0.2em] font-semibold hover:bg-[#171717] hover:text-[#FAF9F6] transition-colors duration-300">
+              Add to Bag
+            </button>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         9. BRAND HIGHLIGHTS (SERVICE PILLARS & INTERNATIONAL EXCELLENCE)
+         ====================================================================== -->
+    <section id="brand-highlights" class="py-16 bg-white border-y border-[#EAEAEA]">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+
+          <div class="flex items-start gap-4 p-4">
+            <div class="w-11 h-11 shrink-0 border border-[#C5A46D]/60 flex items-center justify-center text-[#C5A46D]">
+              <i class="fa-solid fa-globe text-base"></i>
+            </div>
+            <div>
+              <h3 class="text-xs uppercase tracking-[0.2em] font-semibold text-[#171717] mb-1.5">Global Express Delivery
+              </h3>
+              <p class="text-xs text-[#5C5B57] leading-relaxed">Insured air courier shipping across Dhaka, Asia, Europe,
+                and North America.</p>
+            </div>
+          </div>
+
+          <div class="flex items-start gap-4 p-4">
+            <div class="w-11 h-11 shrink-0 border border-[#C5A46D]/60 flex items-center justify-center text-[#C5A46D]">
+              <i class="fa-solid fa-shield-halved text-base"></i>
+            </div>
+            <div>
+              <h3 class="text-xs uppercase tracking-[0.2em] font-semibold text-[#171717] mb-1.5">100% Authentic
+                Guarantee</h3>
+              <p class="text-xs text-[#5C5B57] leading-relaxed">Direct authorized sourcing for Apple wearables, skincare
+                formulations, and luxury labels.</p>
+            </div>
+          </div>
+
+          <div class="flex items-start gap-4 p-4">
+            <div class="w-11 h-11 shrink-0 border border-[#C5A46D]/60 flex items-center justify-center text-[#C5A46D]">
+              <i class="fa-solid fa-rotate-left text-base"></i>
+            </div>
+            <div>
+              <h3 class="text-xs uppercase tracking-[0.2em] font-semibold text-[#171717] mb-1.5">30-Day Effortless
+                Returns</h3>
+              <p class="text-xs text-[#5C5B57] leading-relaxed">Complimentary size exchanges and instant refunds on all
+                unworn or sealed items.</p>
+            </div>
+          </div>
+
+          <div class="flex items-start gap-4 p-4">
+            <div class="w-11 h-11 shrink-0 border border-[#C5A46D]/60 flex items-center justify-center text-[#C5A46D]">
+              <i class="fa-solid fa-headset text-base"></i>
+            </div>
+            <div>
+              <h3 class="text-xs uppercase tracking-[0.2em] font-semibold text-[#171717] mb-1.5">Dedicated Client
+                Concierge</h3>
+              <p class="text-xs text-[#5C5B57] leading-relaxed">Personalized styling, skincare consultation, and
+                technical guidance seven days a week.</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         10. CUSTOMER TESTIMONIALS (SOCIAL PROOF & VERIFIED REVIEWS)
+         ====================================================================== -->
+    <section class="py-20 lg:py-28 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-16">
+        <p class="text-xs uppercase tracking-[0.28em] text-[#C5A46D] font-semibold mb-3">Client Perspectives</p>
+        <h2 class="font-editorial text-3xl sm:text-5xl font-normal text-[#171717]">Trusted by Discerning Shoppers</h2>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+
+        <blockquote class="bg-white border border-[#EAEAEA] p-8 sm:p-10 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center gap-1 text-[#C5A46D] text-xs mb-6">
+              <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+            </div>
+            <p class="font-editorial text-xl italic text-[#171717] leading-relaxed mb-8">
+              &ldquo;The Radiance Revitalizing Face Cream transformed my daily skincare routine within two weeks.
+              Packaging feels like an international Parisian boutique.&rdquo;
+            </p>
+          </div>
+          <footer class="pt-4 border-t border-[#EAEAEA] flex items-center justify-between">
+            <div>
+              <cite class="not-italic text-xs uppercase tracking-[0.18em] font-semibold text-[#171717] block">Nadia
+                Chowdhury</cite>
+              <span class="text-[11px] text-[#5C5B57]">Dhaka &bull; Verified Skincare Buyer</span>
+            </div>
+            <span class="text-[10px] uppercase tracking-widest text-[#C5A46D]">Verified</span>
+          </footer>
+        </blockquote>
+
+        <blockquote class="bg-white border border-[#EAEAEA] p-8 sm:p-10 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center gap-1 text-[#C5A46D] text-xs mb-6">
+              <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+            </div>
+            <p class="font-editorial text-xl italic text-[#171717] leading-relaxed mb-8">
+              &ldquo;Ordered my Apple Watch Series 10 and studio headphones through NEXORA. Arrived the very next
+              morning in pristine sealed condition.&rdquo;
+            </p>
+          </div>
+          <footer class="pt-4 border-t border-[#EAEAEA] flex items-center justify-between">
+            <div>
+              <cite class="not-italic text-xs uppercase tracking-[0.18em] font-semibold text-[#171717] block">Tariq
+                Rahman</cite>
+              <span class="text-[11px] text-[#5C5B57]">London &bull; Verified Tech Client</span>
+            </div>
+            <span class="text-[10px] uppercase tracking-widest text-[#C5A46D]">Verified</span>
+          </footer>
+        </blockquote>
+
+        <blockquote class="bg-white border border-[#EAEAEA] p-8 sm:p-10 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center gap-1 text-[#C5A46D] text-xs mb-6">
+              <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+            </div>
+            <p class="font-editorial text-xl italic text-[#171717] leading-relaxed mb-8">
+              &ldquo;Finally an online destination where menswear tailoring, athletic gear, and daily essentials are
+              curated with genuine editorial restraint.&rdquo;
+            </p>
+          </div>
+          <footer class="pt-4 border-t border-[#EAEAEA] flex items-center justify-between">
+            <div>
+              <cite class="not-italic text-xs uppercase tracking-[0.18em] font-semibold text-[#171717] block">Elena
+                Vance</cite>
+              <span class="text-[11px] text-[#5C5B57]">Singapore &bull; Private Member</span>
+            </div>
+            <span class="text-[10px] uppercase tracking-widest text-[#C5A46D]">Verified</span>
+          </footer>
+        </blockquote>
+
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         MEMBER PORTAL / ACCOUNT ACCESS (PRESERVING LOGIN & SIGNUP FROM REFERENCE)
+         ====================================================================== -->
+    <section id="account-section" class="py-20 bg-white border-t border-[#EAEAEA]">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-start">
+
+          <!-- Member Sign In -->
+          <div class="bg-[#FAF9F6] border border-[#EAEAEA] p-8 sm:p-10">
+            <p class="text-[10px] uppercase tracking-[0.25em] text-[#C5A46D] font-semibold mb-2">Existing Clients</p>
+            <h3 class="font-editorial text-3xl text-[#171717] mb-6">Sign In to Your Account</h3>
+            <form action="#top" method="get" class="space-y-4">
+              <div>
+                <label for="login-username"
+                  class="block text-[11px] uppercase tracking-[0.16em] text-[#5C5B57] mb-1.5">Username or Email</label>
+                <input type="text" id="login-username" name="username" required placeholder="Enter your username"
+                  class="w-full bg-white border border-[#EAEAEA] focus:border-[#C5A46D] px-4 py-3 text-sm text-[#171717] focus:outline-none" />
+              </div>
+              <div>
+                <label for="login-password"
+                  class="block text-[11px] uppercase tracking-[0.16em] text-[#5C5B57] mb-1.5">Password</label>
+                <input type="password" id="login-password" name="password" required
+                  placeholder="&bull;&bull;&bull;&bull;&bull;&bull;&bull;&bull;"
+                  class="w-full bg-white border border-[#EAEAEA] focus:border-[#C5A46D] px-4 py-3 text-sm text-[#171717] focus:outline-none" />
+              </div>
+              <button type="submit"
+                class="w-full bg-[#171717] text-[#FAF9F6] py-3.5 text-xs uppercase tracking-[0.22em] font-semibold hover:bg-[#C5A46D] hover:text-[#171717] transition-colors duration-300">
+                Sign In
+              </button>
+            </form>
+          </div>
+
+          <!-- New Member Registration (Preserving First Name, Last Name, Phone, Email, Username, Password) -->
+          <div class="bg-[#FAF9F6] border border-[#EAEAEA] p-8 sm:p-10">
+            <p class="text-[10px] uppercase tracking-[0.25em] text-[#C5A46D] font-semibold mb-2">NEXORA Priv&eacute;</p>
+            <h3 class="font-editorial text-3xl text-[#171717] mb-6">Complete Your Registration</h3>
+            <form action="#top" method="get" class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <label for="reg-fname" class="block text-[11px] uppercase tracking-[0.16em] text-[#5C5B57] mb-1.5">First
+                  Name</label>
+                <input type="text" id="reg-fname" name="firstName" required placeholder="First name"
+                  class="w-full bg-white border border-[#EAEAEA] focus:border-[#C5A46D] px-4 py-2.5 text-sm text-[#171717] focus:outline-none" />
+              </div>
+              <div>
+                <label for="reg-lname" class="block text-[11px] uppercase tracking-[0.16em] text-[#5C5B57] mb-1.5">Last
+                  Name</label>
+                <input type="text" id="reg-lname" name="lastName" required placeholder="Last name"
+                  class="w-full bg-white border border-[#EAEAEA] focus:border-[#C5A46D] px-4 py-2.5 text-sm text-[#171717] focus:outline-none" />
+              </div>
+              <div>
+                <label for="reg-phone" class="block text-[11px] uppercase tracking-[0.16em] text-[#5C5B57] mb-1.5">Phone
+                  (11 Digits)</label>
+                <input type="tel" id="reg-phone" name="phone" maxlength="11" pattern="[0-9]{11}" required
+                  placeholder="017XXXXXXXX"
+                  class="w-full bg-white border border-[#EAEAEA] focus:border-[#C5A46D] px-4 py-2.5 text-sm text-[#171717] focus:outline-none" />
+              </div>
+              <div>
+                <label for="reg-email" class="block text-[11px] uppercase tracking-[0.16em] text-[#5C5B57] mb-1.5">Email
+                  Address</label>
+                <input type="email" id="reg-email" name="email" required placeholder="name@gmail.com"
+                  class="w-full bg-white border border-[#EAEAEA] focus:border-[#C5A46D] px-4 py-2.5 text-sm text-[#171717] focus:outline-none" />
+              </div>
+              <div>
+                <label for="reg-user"
+                  class="block text-[11px] uppercase tracking-[0.16em] text-[#5C5B57] mb-1.5">Username</label>
+                <input type="text" id="reg-user" name="username" required placeholder="Choose username"
+                  class="w-full bg-white border border-[#EAEAEA] focus:border-[#C5A46D] px-4 py-2.5 text-sm text-[#171717] focus:outline-none" />
+              </div>
+              <div>
+                <label for="reg-pass"
+                  class="block text-[11px] uppercase tracking-[0.16em] text-[#5C5B57] mb-1.5">Password</label>
+                <input type="password" id="reg-pass" name="password" required placeholder="Create password"
+                  class="w-full bg-white border border-[#EAEAEA] focus:border-[#C5A46D] px-4 py-2.5 text-sm text-[#171717] focus:outline-none" />
+              </div>
+              <div class="sm:col-span-2 pt-2">
+                <button type="submit"
+                  class="w-full border border-[#171717] text-[#171717] py-3.5 text-xs uppercase tracking-[0.22em] font-semibold hover:bg-[#171717] hover:text-[#FAF9F6] transition-colors duration-300">
+                  Create NEXORA Membership
+                </button>
+              </div>
+            </form>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         11. NEWSLETTER SUBSCRIPTION
+         ====================================================================== -->
+    <section class="py-20 lg:py-24 bg-[#171717] text-[#FAF9F6] border-b border-white/10">
+      <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+        <p class="text-xs uppercase tracking-[0.3em] text-[#C5A46D] font-semibold mb-3">The NEXORA Dispatch</p>
+        <h2 class="font-editorial text-3xl sm:text-5xl font-normal mb-4">
+          Private Access to New Collections
+        </h2>
+        <p class="text-sm text-[#FAF9F6]/75 font-light max-w-lg mx-auto leading-relaxed mb-8">
+          Subscribe to receive early invitations to limited drops, botanical skincare formulations, and 15% privilege on
+          your first order.
+        </p>
+        <form action="#top" method="get" class="flex flex-col sm:flex-row max-w-lg mx-auto gap-3">
+          <label for="newsletter-email" class="sr-only">Email Address</label>
+          <input type="email" id="newsletter-email" name="newsletter_email" required
+            placeholder="Enter your email address"
+            class="flex-1 bg-white/5 border border-white/20 focus:border-[#C5A46D] px-5 py-4 text-sm text-[#FAF9F6] placeholder-[#FAF9F6]/50 focus:outline-none" />
+          <button type="submit"
+            class="bg-[#C5A46D] text-[#171717] px-8 py-4 text-xs uppercase tracking-[0.22em] font-semibold hover:bg-[#FAF9F6] transition-colors duration-300">
+            Subscribe
+          </button>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ========================================================================
+       12. COMPLETE FOOTER
+       ======================================================================== -->
+  <footer class="bg-[#171717] text-[#FAF9F6] pt-20 pb-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-12 pb-16 border-b border-white/10">
+
+        <!-- Brand Column -->
+        <div class="lg:col-span-4 space-y-5">
+          <div class="flex items-center gap-3">
+            <span
+              class="w-8 h-8 border border-[#C5A46D] flex items-center justify-center text-xs font-semibold tracking-widest text-[#C5A46D]">
+              N
+            </span>
+            <span class="text-2xl font-semibold tracking-[0.28em] text-[#FAF9F6]">NEXORA</span>
+          </div>
+          <p class="text-xs uppercase tracking-[0.24em] text-[#C5A46D]">Discover More. Live Better.</p>
+          <p class="text-xs text-[#FAF9F6]/70 leading-relaxed max-w-sm">
+            An international luxury multi-category retail destination bridging modern tailoring, botanical skincare,
+            wearable horology, and precision electronics.
+          </p>
+          <div class="flex items-center gap-4 pt-2">
+            <a href="#top" aria-label="Instagram"
+              class="w-9 h-9 border border-white/15 flex items-center justify-center text-xs text-[#FAF9F6]/80 hover:border-[#C5A46D] hover:text-[#C5A46D] transition-colors">
+              <i class="fa-brands fa-instagram"></i>
+            </a>
+            <a href="#top" aria-label="Facebook"
+              class="w-9 h-9 border border-white/15 flex items-center justify-center text-xs text-[#FAF9F6]/80 hover:border-[#C5A46D] hover:text-[#C5A46D] transition-colors">
+              <i class="fa-brands fa-facebook-f"></i>
+            </a>
+            <a href="#top" aria-label="X Twitter"
+              class="w-9 h-9 border border-white/15 flex items-center justify-center text-xs text-[#FAF9F6]/80 hover:border-[#C5A46D] hover:text-[#C5A46D] transition-colors">
+              <i class="fa-brands fa-x-twitter"></i>
+            </a>
+            <a href="#top" aria-label="LinkedIn"
+              class="w-9 h-9 border border-white/15 flex items-center justify-center text-xs text-[#FAF9F6]/80 hover:border-[#C5A46D] hover:text-[#C5A46D] transition-colors">
+              <i class="fa-brands fa-linkedin-in"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Shopping Links -->
+        <div class="lg:col-span-2 space-y-4">
+          <h4 class="text-xs uppercase tracking-[0.22em] text-[#C5A46D] font-semibold">Shopping</h4>
+          <ul class="space-y-3 text-xs text-[#FAF9F6]/75">
+            <li><a href="#new-arrivals" class="hover:text-[#C5A46D] transition-colors">New Arrivals</a></li>
+            <li><a href="#best-sellers" class="hover:text-[#C5A46D] transition-colors">Best Sellers</a></li>
+            <li><a href="#trending-products" class="hover:text-[#C5A46D] transition-colors">Trending Now</a></li>
+            <li><a href="#exclusive-collections" class="hover:text-[#C5A46D] transition-colors">Exclusive
+                Collections</a></li>
+            <li><a href="#featured-products" class="hover:text-[#C5A46D] transition-colors">Seasonal Archive</a></li>
+          </ul>
+        </div>
+
+        <!-- Product Categories -->
+        <div class="lg:col-span-3 space-y-4">
+          <h4 class="text-xs uppercase tracking-[0.22em] text-[#C5A46D] font-semibold">Categories</h4>
+          <ul class="space-y-3 text-xs text-[#FAF9F6]/75">
+            <li><a href="#categories" class="hover:text-[#C5A46D] transition-colors">Men&rsquo;s Shirts, Jeans, Shoes
+                &amp; Watches</a></li>
+            <li><a href="#categories" class="hover:text-[#C5A46D] transition-colors">Women&rsquo;s Fashion &amp;
+                Footwear</a></li>
+            <li><a href="#best-sellers" class="hover:text-[#C5A46D] transition-colors">Botanical Skincare &amp; Face
+                Cream</a></li>
+            <li><a href="#exclusive-collections" class="hover:text-[#C5A46D] transition-colors">Electronics,
+                Smartwatches &amp; Audio</a></li>
+            <li><a href="#categories" class="hover:text-[#C5A46D] transition-colors">Sports &amp; Athletics
+                Equipment</a></li>
+          </ul>
+        </div>
+
+        <!-- Customer Support & Contact -->
+        <div class="lg:col-span-3 space-y-4">
+          <h4 class="text-xs uppercase tracking-[0.22em] text-[#C5A46D] font-semibold">Client Concierge</h4>
+          <ul class="space-y-3 text-xs text-[#FAF9F6]/75">
+            <li><a href="#account-section" class="hover:text-[#C5A46D] transition-colors">My Account &amp;
+                Registration</a></li>
+            <li><a href="#brand-highlights" class="hover:text-[#C5A46D] transition-colors">Shipping &amp; 30-Day
+                Returns</a></li>
+            <li><a href="#brand-highlights" class="hover:text-[#C5A46D] transition-colors">Authenticity Guarantee</a>
+            </li>
+            <li class="pt-2 text-[#FAF9F6]/90 flex items-center gap-2.5">
+              <i class="fa-regular fa-envelope text-[#C5A46D]"></i>
+              <span>concierge@nexora-global.com</span>
+            </li>
+            <li class="text-[#FAF9F6]/90 flex items-center gap-2.5">
+              <i class="fa-solid fa-phone text-[#C5A46D]"></i>
+              <span>+880 1700-000000 &bull; +1 (800) 555-0199</span>
+            </li>
+          </ul>
+        </div>
+
+      </div>
+
+      <!-- Bottom Copyright Bar -->
+      <div
+        class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-[11px] text-[#FAF9F6]/50 tracking-wider">
+        <p>&copy; 2026 NEXORA International. All Rights Reserved. Discover More. Live Better.</p>
+        <div class="flex items-center gap-6">
+          <a href="#top" class="hover:text-[#C5A46D] transition-colors">Privacy Policy</a>
+          <a href="#top" class="hover:text-[#C5A46D] transition-colors">Terms of Service</a>
+          <a href="#top" class="hover:text-[#C5A46D] transition-colors">Cookie Preferences</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+</body>
+
+</html>
